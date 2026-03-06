@@ -1,0 +1,151 @@
+/* Global Reset */
+body {
+  background-color: #0c0c0c;
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+/* The Grid Container */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  width: 100%;
+  box-sizing: border-box;
+  gap: 30px;
+  padding: 40px;
+}
+
+/* styling movie cards */
+.movie-card {
+  background: #181818;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 10px 10px 16px white;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.movie-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+.movie-card img {
+  width: 100%;
+  aspect-ratio: 2/3; 
+  object-fit: cover;
+}
+
+.movie-card h3 {
+  padding: 10px 15px 5px;
+  margin: 0;
+  font-size: 1.1rem;
+  color: white;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis; 
+}
+
+.movie-card p {
+  padding: 0 15px 15px;
+  margin: 0;
+  color: #b3b3b3;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.home-container{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #0c0c0c;
+    color: white;
+}
+.home-header{
+    width: 100%;
+    padding: 3rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(to bottom, #141414, #0c0c0c);
+}
+
+.logo{
+    color: #e50914;
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 800;
+}
+
+.search-form{
+    display: flex;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.search-input{
+    flex: 1;
+    padding: 14px 25px;
+    border: none;
+    background: #1a1a1a;
+    color: white;
+    font-size: 1rem;
+    outline: none;
+}
+
+.search-button{
+    padding: 14px 30px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3;
+}
+
+.search-button:hover{
+    background-color: #b20710;
+}
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* This centers everything horizontally */
+  justify-content: center;
+  padding: 50px 20px;
+  background: linear-gradient(to bottom, #141414, #0c0c0c);
+}
+
+header h1 {
+  color: #e50914; /* Netflix Red */
+  font-size: 3.5rem;
+  margin: 0 0 20px 0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* The input styling */
+header input {
+  width: 100%;
+  max-width: 500px; /* Limits width so it doesn't get too long */
+  padding: 12px 25px;
+  background-color: #222;
+  border: 1px solid #444;
+  border-radius: 30px; /* Rounded pill shape */
+  color: white;
+  font-size: 1.1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+header input:focus {
+  border-color: #e50914; /* Glow red when typing */
+}
